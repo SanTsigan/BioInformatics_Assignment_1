@@ -1,0 +1,305 @@
+########################################
+# Program: needle
+# Rundate: Sun  5 Apr 2026 18:40:13
+# Commandline: needle
+#    -auto
+#    -stdout
+#    -asequence emboss_needle-I20260405-184008-0633-9978365-p1m.asequence
+#    -bsequence emboss_needle-I20260405-184008-0633-9978365-p1m.bsequence
+#    -datafile EDNAFULL
+#    -gapopen 10.0
+#    -gapextend 0.5
+#    -endopen 10.0
+#    -endextend 0.5
+#    -aformat3 pair
+#    -snucleotide1
+#    -snucleotide2
+# Align_format: pair
+# Report_file: stdout
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: NM_001038.6
+# 2: NM_001406028.1
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 3252
+# Identity:    2085/3252 (64.1%)
+# Similarity:  2085/3252 (64.1%)
+# Gaps:         767/3252 (23.6%)
+# Score: 7641.5
+# 
+#
+#=======================================
+
+NM_001038.6        1 GCTTCCATCCCTGGCCGGCCAGCGGGCGGGCTCCCCAGCCAGGCCGCTGC     50
+                                                                       
+NM_001406028.      1 --------------------------------------------------      0
+
+NM_001038.6       51 ACCTGTCAGGGGAACAAGCTGGAGGAGCAGGACCCTAGACCTCTGCAGCC    100
+                                                                       
+NM_001406028.      1 --------------------------------------------------      0
+
+NM_001038.6      101 CATACCAGGTCTCATGGAGGGGAACAAGCTGGAGGAGCAGGACTCTAGCC    150
+                                                                       
+NM_001406028.      1 --------------------------------------------------      0
+
+NM_001038.6      151 CTCCACAGTCCACTCCAGGGCTCATGAAGGGGAACAAGCGTGAGGAGCAG    200
+                                                                       
+NM_001406028.      1 --------------------------------------------------      0
+
+NM_001038.6      201 GGGCTGGGCCCCGAACCTGCGGCGCCCCAGCAGCCCACGGCGGAGGAGGA    250
+                                                                       
+NM_001406028.      1 --------------------------------------------------      0
+
+NM_001038.6      251 GGCCCTGATCGAGTTCCACCGCTCCTACCGAGA-----GCTCTTCGAGTT    295
+                                                   |||     |||    ||||.
+NM_001406028.      1 ------------------------------AGAAGCCCGCT----GAGTC     16
+
+NM_001038.6      296 CTTCTGCAACAACACCACCATCCACGGCGCCATCCGCCTGGTGT-GCTCC    344
+                     |  |.|||                               ||.|| ||.||
+NM_001406028.     17 C--CAGCA-------------------------------GGAGTGGCCCC     33
+
+NM_001038.6      345 CAGCACA-ACCGCATGAAGA--CGGCCTTCTGGGCAGTGCTGTGGCTCTG    391
+                     |||..|| .|||||.|.|||  .||||  |.|||||| ||          
+NM_001406028.     34 CAGGCCAGGCCGCAGGGAGAGGAGGCC--CGGGGCAG-GC----------     70
+
+NM_001038.6      392 CACCTTTGGCATGATGTACTGGCAATTCGGCCTGCTTTTCGGAGAGTACT    441
+                             |||||             .|||||    ||||||       .
+NM_001406028.     71 --------GCATG-------------GCGGCC----TTTCGG-------C     88
+
+NM_001038.6      442 TCAGCT-ACCCCGTCAGCCTCAACATCAACCTCAACTCGGACAAGCTCGT    490
+                     ||.||| ||     |||.|                  |||        ||
+NM_001406028.     89 TCGGCTGAC-----CAGAC------------------CGG--------GT    107
+
+NM_001038.6      491 CTTCCCCGCAGTGACCATCTGCACCCTCAATCCCTA-----CAGGTACCC    535
+                            |.|||                    ||||     .||.|||.|
+NM_001406028.    108 -------GGAGT--------------------CCTAGGAGGAAGATACAC    130
+
+NM_001038.6      536 GGAAATTAAAGAGGAGCTGGAGGAGCTGGACCGCATCACAGAGCAGACGC    585
+                     .||||||||||||||.|||||.|||||||||||||||||.||.|||||||
+NM_001406028.    131 TGAAATTAAAGAGGATCTGGAAGAGCTGGACCGCATCACGGAACAGACGC    180
+
+NM_001038.6      586 TCTTTGACCTGTACAAATACAGCTCCT-------TCACCACTCTCGTGGC    628
+                     |.|||||||||||||||||||.|||.|       ||.|||..||.|.|||
+NM_001406028.    181 TTTTTGACCTGTACAAATACAACTCTTCCTACACTCGCCAGGCTGGGGGC    230
+
+NM_001038.6      629 CGGCTCCCGCAGCCGTCGCGACCTGCGGGGGACTCTGCCGCACCCCTTGC    678
+                     | ||..|||||||...||||||||.|||||..||||.||.||||||.|||
+NM_001406028.    231 C-GCCGCCGCAGCACCCGCGACCTCCGGGGTGCTCTCCCACACCCCCTGC    279
+
+NM_001038.6      679 AGCGCCTGAGGGTCCCGCCCCCGCC---TCACGGGGCCCG-TCGAGCCCG    724
+                     ||||||||.|....||.||.|||||   ||.|   ||||| ||| ||.||
+NM_001406028.    280 AGCGCCTGCGCACACCACCTCCGCCCAATCCC---GCCCGCTCG-GCGCG    325
+
+NM_001038.6      725 TAGCGTGGCCTCCAGCTTGCGGGACAACAACCCCCAGGTGGACTGGAAGG    774
+                     .||||.|.|||||||..|.||.||||||||.|||||.||||||.||||||
+NM_001406028.    326 CAGCGCGTCCTCCAGTGTACGCGACAACAATCCCCAAGTGGACAGGAAGG    375
+
+NM_001038.6      775 ACTGGAAGATCGGCTTCCAGCTGTGCAACCAGAACAAATCGGACTGCTTC    824
+                     |||||||.|||||||||||.||||||||||||||||||||.|||||||||
+NM_001406028.    376 ACTGGAAAATCGGCTTCCAACTGTGCAACCAGAACAAATCAGACTGCTTC    425
+
+NM_001038.6      825 TACCAGACATACTCATCAGGGGTGGATGCGGTGAGGGAGTGGTACCGCTT    874
+                     |||||||||||||||||.|||||||||||.|||||.||.|||||||||||
+NM_001406028.    426 TACCAGACATACTCATCCGGGGTGGATGCCGTGAGAGAATGGTACCGCTT    475
+
+NM_001038.6      875 CCACTACATCAACATCCTGTCGAGGCTGCCAGAGACTCT-GCCATCCCTG    923
+                     |||.|||||||||||.|||||.||.|||||.||.|| || |||..|.||.
+NM_001406028.    476 CCATTACATCAACATTCTGTCCAGACTGCCCGACAC-CTCGCCTGCTCTA    524
+
+NM_001038.6      924 GAGGAGGACACGCTGGGCAACTTCATCTTCGCCTGCCGCTTCAACCAGGT    973
+                     |||||.||..|.|||||||.|||||||||..||||.||.||||||||||.
+NM_001406028.    525 GAGGAAGAAGCCCTGGGCAGCTTCATCTTTACCTGTCGTTTCAACCAGGC    574
+
+NM_001038.6      974 CTCCTGCAACCAGGCGAATTACTCTCACTTCCACCACCCGATGTATGGAA   1023
+                     |.|||||||.|||||||||||.|||||.|||||||||||.||||||||.|
+NM_001406028.    575 CCCCTGCAATCAGGCGAATTATTCTCAGTTCCACCACCCCATGTATGGGA    624
+
+NM_001038.6     1024 ACTGCTATACTTTCAATGACAAGAACAACTCCAACCTCTGGATGTCTTCC   1073
+                     |||||||.||||||||..||||||||||||||||.|||||||||||||||
+NM_001406028.    625 ACTGCTACACTTTCAACAACAAGAACAACTCCAATCTCTGGATGTCTTCC    674
+
+NM_001038.6     1074 ATGCCTGGAATCAACAACGGTCTGTCCCTGATGCTGCGCGCAGAGCAGAA   1123
+                     |||||||||.|||||||.|||.|||||||||..||||||.||||||||||
+NM_001406028.    675 ATGCCTGGAGTCAACAATGGTTTGTCCCTGACACTGCGCACAGAGCAGAA    724
+
+NM_001038.6     1124 TGACTTCATTCCCCTGCTGTCCACAGTGACTGGGGCCCGGGTAATGGTGC   1173
+                     |||||||||.||||||||||||||||||||.||||||.||||.|||||||
+NM_001406028.    725 TGACTTCATCCCCCTGCTGTCCACAGTGACGGGGGCCAGGGTGATGGTGC    774
+
+NM_001038.6     1174 ACGGGCAGGATGAACCTGCCTTTATGGATGATGGTGGCTTTAACTTGCGG   1223
+                     ||||.||||||||.|||||.||||||||||||||||||||.|||.||.||
+NM_001406028.    775 ACGGTCAGGATGAGCCTGCTTTTATGGATGATGGTGGCTTCAACGTGAGG    824
+
+NM_001038.6     1224 CCTGGCGTGGAGACCTCCATCAGCATGAGGAAGGAAACCCTGGACAGACT   1273
+                     |||||.|||||||||||||||||.|||||.||||||.||||||||||.||
+NM_001406028.    825 CCTGGTGTGGAGACCTCCATCAGTATGAGAAAGGAAGCCCTGGACAGCCT    874
+
+NM_001038.6     1274 TGGGGGCGATTATGGCGACTGCACCAAGAATGGCAGTGATGTTCCTGTTG   1323
+                     .||.|||.|.||.||.||||||||..||||||||||||||||.|||||..
+NM_001406028.    875 CGGAGGCAACTACGGAGACTGCACTGAGAATGGCAGTGATGTCCCTGTCA    924
+
+NM_001038.6     1324 AGAACCTTTACCCTTCAAAGTACACACAGCAGGTGTGTATTCACTCCTGC   1373
+                     |||||||||||||.||.||||||||||||||||||||.||||||||||||
+NM_001406028.    925 AGAACCTTTACCCCTCCAAGTACACACAGCAGGTGTGCATTCACTCCTGC    974
+
+NM_001038.6     1374 TTCCAGGAGAGCATGATCAAGGAGTGTGGCTGTGCCTACATCTTCTATCC   1423
+                     ||||||||||.||||||||||.|||||||||||||||||||||||||.||
+NM_001406028.    975 TTCCAGGAGAACATGATCAAGAAGTGTGGCTGTGCCTACATCTTCTACCC   1024
+
+NM_001038.6     1424 GCGGCCCCAGAACGTGGAGTACTGTGACTACAGAAAGCACAGTTCCTGGG   1473
+                     ...||||.||...||.||||.||||||||||..||||||.||.|||||||
+NM_001406028.   1025 TAAGCCCAAGGGTGTAGAGTTCTGTGACTACCTAAAGCAGAGCTCCTGGG   1074
+
+NM_001038.6     1474 GGTACTGCTACTATAAGCTCCAGGTTGACTTCTCCTCAGACCACCTGGGC   1523
+                     |.||||||||||||||.||.||||.||.||||||||..||...|||||||
+NM_001406028.   1075 GCTACTGCTACTATAAACTGCAGGCTGCCTTCTCCTTGGATAGCCTGGGC   1124
+
+NM_001038.6     1524 TGTTTCACCAAGTGCCGGAAGCCATGCAGCGTGACCAGCTACCAGCTCTC   1573
+                     ||.|||.||||||||.|||||||.|||||.|||||||.||||.|||||||
+NM_001406028.   1125 TGCTTCTCCAAGTGCAGGAAGCCGTGCAGTGTGACCAACTACAAGCTCTC   1174
+
+NM_001038.6     1574 TGCTGGTTACTCACGATGGCCCTCGGTGACATCCCAGGAATGGGTCTTCC   1623
+                     ||||||.||||||.|||||||.||.||||..||||||||.|||.|||||.
+NM_001406028.   1175 TGCTGGCTACTCAAGATGGCCGTCTGTGAAGTCCCAGGATTGGATCTTCG   1224
+
+NM_001038.6     1624 AGATGCTATCGCGACAGAACAATTACACCGTCAACAACAAGAGAAATGGA   1673
+                     ||||||||||....|||||.||||||||..||||||||||.|||||.|||
+NM_001406028.   1225 AGATGCTATCCTTGCAGAATAATTACACGATCAACAACAAAAGAAACGGA   1274
+
+NM_001038.6     1674 GTGGCCAAAGTCAACATCTTCTTCAAGGAGCTGAACTACAAAACCAATTC   1723
+                     ||.||.|||.||||||||||||||||.|||||||||||.|||||.|||||
+NM_001406028.   1275 GTTGCTAAACTCAACATCTTCTTCAAAGAGCTGAACTATAAAACTAATTC   1324
+
+NM_001038.6     1724 TGAGTCTCCCTCTGTCACGATGGTCACCCTCCTGTCCAACCTGGGCAGCC   1773
+                     .|||||||||||||||||||||||||.|||||||||||||||||||||||
+NM_001406028.   1325 GGAGTCTCCCTCTGTCACGATGGTCAGCCTCCTGTCCAACCTGGGCAGCC   1374
+
+NM_001038.6     1774 AGTGGAGCCTGTGGTTCGGCTCCTCGGTGTTGTCTGTGGTGGAGATGGCT   1823
+                     ||||||||||||||||||||||.||.|||.||||.||||||||.|||||.
+NM_001406028.   1375 AGTGGAGCCTGTGGTTCGGCTCATCTGTGCTGTCCGTGGTGGAAATGGCG   1424
+
+NM_001038.6     1824 GAGCTCGTCTTTGACCTGCTGGTCATCATGTTCCTCATGCTGCTCCGAAG   1873
+                     ||||||.||||.|||||.||||||||||...||.|||||.|.||.|..||
+NM_001406028.   1425 GAGCTCATCTTCGACCTCCTGGTCATCACACTCATCATGTTACTGCACAG   1474
+
+NM_001038.6     1874 GTTCCGAAGCCGATACTGGTCTCCAGGCCGAGGGGGCAGGGGTGCTCA-G   1922
+                     ||||||.|||||.||||||||||||||.|||||||.||||||||| || |
+NM_001406028.   1475 GTTCCGGAGCCGGTACTGGTCTCCAGGACGAGGGGCCAGGGGTGC-CAGG   1523
+
+NM_001038.6     1923 GAGGTAGCCTCCACCCTGGCATCCTCCCCTCCTTCCCACTTCTGCCCCCA   1972
+                     |||||.|||||.||||..||.||||||...|||||||..|||||.|||||
+NM_001406028.   1524 GAGGTGGCCTCTACCCCAGCTTCCTCCTTCCCTTCCCGTTTCTGTCCCCA   1573
+
+NM_001038.6     1973 CCCCATGTCTCTG------TCCTTGTCCCAGCCAGGCCCTGCTCCCTCTC   2016
+                     |||.|..||.|.|      ||.|||.||||| ||||.|..|..|||||.|
+NM_001406028.   1574 CCCTACATCCCCGCCACCTTCTTTGCCCCAG-CAGGGCACGACCCCTCCC   1622
+
+NM_001038.6     2017 C-AGCCTTGACAGCCCCTCCCCCTGCCTATGCCACCCTGGGCCC--CCGC   2063
+                     | .|||.|||||||||||||.|||||||||||.|||||.|||||  |.||
+NM_001406028.   1623 CTGGCCCTGACAGCCCCTCCACCTGCCTATGCTACCCTAGGCCCCTCTGC   1672
+
+NM_001038.6     2064 CCATCTCCAGGGGGCTCTGCAGGGGCCAGTTCCTCCACCTGTCCTCTGG-   2112
+                     |  ||||||..||.|||.||.|.|.|..|.||.||..|||||.|||.|| 
+NM_001406028.   1673 C--TCTCCACTGGACTCGGCTGTGCCTGGCTCTTCTGCCTGTGCTCCGGC   1720
+
+NM_001038.6     2113 --GGGGGCCCTGAGAGGGAAGGAGAG-GTTTCTCACACCAAGG-CAGATG   2158
+                       .||..|.|||||||   ||||||| |.|.|||.||||.||| ||| ||
+NM_001406028.   1721 CATGGCACTCTGAGAG---AGGAGAGTGCTCCTCTCACCCAGGCCAG-TG   1766
+
+NM_001038.6     2159 CTCCTCTGGTGGGAGGGTGCTGGCCCTGGCAAGATTGAAGGATGTGCAGG   2208
+                     |||                |||.|.||               |..|||..
+NM_001406028.   1767 CTC----------------CTGTCACT---------------TCAGCACA   1785
+
+NM_001038.6     2209 GCTTCCTCTCAGAGCCGCCCAAACTGCCGTTGATGTGT---GGAGG----   2251
+                     .||||    ||.|||.|||| |.|||.|.|||.|||||   |||||    
+NM_001406028.   1786 TCTTC----CACAGCTGCCC-AGCTGTCTTTGGTGTGTCCCGGAGGAACA   1830
+
+NM_001038.6     2252 GG--AAGCAAGATGGGTAAGGGCTCAGGAAGTTGCTCCA-AGAACAGTAG   2298
+                     ||  |||||||        ||||.|||||||||| |||| ||.||||..|
+NM_001406028.   1831 GGCTAAGCAAG--------GGGCCCAGGAAGTTG-TCCAGAGGACAGGGG   1871
+
+NM_001038.6     2299 CTGATGAAGCTGCCCAGAAGTGCCTTGGCTCCAGCCCTGTACCCCTTGGT   2348
+                     ||.||| ||||||.||||         |||   ||||||  |||      
+NM_001406028.   1872 CTAATG-AGCTGCTCAGA---------GCT---GCCCTG--CCC------   1900
+
+NM_001038.6     2349 ACTGCCTCTGAACACTCTGGTTTCCCCACCCAACTGCGGCTAAGTCTCTT   2398
+                      ||||.||||||||  |||.|||  ||||.|||...|||..|||||.|.|
+NM_001406028.   1901 -CTGCTTCTGAACA--CTGCTTT--CCACACAAGCACGGGCAAGTCCCCT   1945
+
+NM_001038.6     2399 TTTCCCTTGGATCAGCCAAGCGAAACTTGGAGCTTTGACAAGGAACTTTC   2448
+                     ||.||||||||||||||||||.|.||||||||||||||||||||||.|||
+NM_001406028.   1946 TTACCCTTGGATCAGCCAAGCCAGACTTGGAGCTTTGACAAGGAACGTTC   1995
+
+NM_001038.6     2449 CTAAGAAACCGCTGATAACCA---GGACAAAACAC----AACCAAGGGTA   2491
+                     |...|||||       .||||   |.||..|||||    ||.|||||   
+NM_001406028.   1996 CCGGGAAAC-------GACCAAACGAACCGAACACATATAAACAAGG---   2035
+
+NM_001038.6     2492 CACGCAGGCATG--CACGGGTTTCCTGCCCAGCGACGGCTTAAGCCAGCC   2539
+                     |||..||...||  |||.|..||||..|||..|||         ||||  
+NM_001406028.   2036 CACAGAGAAGTGGCCACAGCCTTCCCACCCCACGA---------CCAG--   2074
+
+NM_001038.6     2540 CCCGACTGGCCTGGCCACACTGCTCTCCAGTAGCACAGATGTCTGCTCCT   2589
+                       .|||||||||||||.|||||||.||.||.| ||||||||||||||.|.
+NM_001406028.   2075 --AGACTGGCCTGGCCTCACTGCTTTCAAGGA-CACAGATGTCTGCTACC   2121
+
+NM_001038.6     2590 CCTCTTGAACTTGGGTGGGAAACCCCACCCAAAAGCCCCCTTTGTTA---   2636
+                     |||||||||||||||||||.|||||||||||||||||||| ||||||   
+NM_001406028.   2122 CCTCTTGAACTTGGGTGGGGAACCCCACCCAAAAGCCCCC-TTGTTAGCT   2170
+
+NM_001038.6     2637 CTTAGGCAATTCCCCTTCCCTGACTCCCGAGGGCTAGGGCTAGAGCAGAC   2686
+                     |||.||||||||.||||||||.|||||..||||...|||||||||     
+NM_001406028.   2171 CTTTGGCAATTCTCCTTCCCTCACTCCTCAGGGTGGGGGCTAGAG-----   2215
+
+NM_001038.6     2687 CCGGGTAAGTAAAGGCAGAC--CCAGGGCTCCTCTAGCCTCA--------   2726
+                               .|||.|.|||  |     ||||||.|..||||        
+NM_001406028.   2216 ----------TAAGCCTGACATC-----CTCCTCCATTCTCAAGACTCTC   2250
+
+NM_001038.6     2727 --------------TACCC-GTGCCCTCACAGAGCCATGCCCCGGCACCT   2761
+                                   ||||| ||.|||   |||.|             |||
+NM_001406028.   2251 TCTCTTTCATTTGGTACCCTGTACCC---CAGTG-------------CCT   2284
+
+NM_001038.6     2762 CTGCCCTGTGTCTTTCATACCT-CTACATGTCTGC---TTGAGATATTTC   2807
+                     ||||     |||      .||| ||.|.|||.|||   .||||.|.||||
+NM_001406028.   2285 CTGC-----GTC------GCCTCCTTCTTGTGTGCCTTCTGAGCTGTTTC   2323
+
+NM_001038.6     2808 CTCAGCCTGAAAGTTTCCCCAACCATCTGCCAGAGAACTCCTATGCATCC   2857
+                     .|||||||                       ||| ||||           
+NM_001406028.   2324 TTCAGCCT-----------------------AGA-AACT-----------   2338
+
+NM_001038.6     2858 CTTAGAACCCTGCTC--AGACACCATTACTTTTGTGAACGC-TTCTGCCA   2904
+                            ||||||||  ||.||||.||.|||||||||||.| ||| .||.
+NM_001406028.   2339 -------CCCTGCTCAAAGGCACCTTTGCTTTTGTGAACTCGTTC-ACCC   2380
+
+NM_001038.6     2905 CATCTTGTCTTCCCCAAAATTGATCACTCCGCCTTCTCCTGGGCT----C   2950
+                     .|||.|||||.|||||..||||      ||.||.|||||   .||    |
+NM_001406028.   2381 TATCCTGTCTCCCCCAGGATTG------CCCCCCTCTCC---CCTCACCC   2421
+
+NM_001038.6     2951 CCGTAGCACACTATAACATCTGCTGGAGT-GTTGCTGTTGCACCATACTT   2999
+                     ||..||||            |||||.|.| |.||||    || |||.|||
+NM_001406028.   2422 CCACAGCA------------TGCTGTATTAGATGCT----CA-CATTCTT   2454
+
+NM_001038.6     3000 TCTTGTACATTTGTGTCTCCCTTCCCAACTAGACTGTAAGTGCCTTGCGG   3049
+                     |..|||.||      |||||||    ...||||||| ||.||   |||  
+NM_001406028.   2455 TTGTGTCCA------TCTCCCT----GGGTAGACTG-AACTG---TGC--   2488
+
+NM_001038.6     3050 TCAGGGACTGAATCTTGCCCGTTTATGTATGC-TCCATGTCTAGCCCATC   3098
+                     ||||||| |||...||||.|.|||.|||||.| |||.| |||||||||..
+NM_001406028.   2489 TCAGGGA-TGAGCTTTGCTCATTTTTGTATCCTTCCGT-TCTAGCCCAGT   2536
+
+NM_001038.6     3099 ATCCTGCTTGGAGCAAGTAGGCAGGAGCTCAATAAATGTTTGTTGCATGA   3148
+                     ||||..||||||.||.||||||||...|||||||||||.|||||.|||.|
+NM_001406028.   2537 ATCCCACTTGGACCAGGTAGGCAGATACTCAATAAATGCTTGTTCCATCA   2586
+
+NM_001038.6     3149 A-   3149
+                     | 
+NM_001406028.   2587 AA   2588
+
+
+#---------------------------------------
+#---------------------------------------
